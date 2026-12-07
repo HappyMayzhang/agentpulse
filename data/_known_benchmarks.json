@@ -1901,5 +1901,205 @@
       "knowledge",
       "reasoning"
     ]
+  },
+  "agentehr": {
+    "name": "AgentEHR",
+    "categories": [
+      "agents",
+      "healthcare"
+    ]
+  },
+  "agentehr-common": {
+    "name": "AgentEHR (common)",
+    "categories": [
+      "agents",
+      "healthcare"
+    ]
+  },
+  "agentehr-rare": {
+    "name": "AgentEHR (rare)",
+    "categories": [
+      "agents",
+      "healthcare"
+    ]
+  },
+  "clinseek-bench": {
+    "name": "ClinSeek-Bench",
+    "categories": [
+      "agents",
+      "healthcare"
+    ]
+  },
+  "emb": {
+    "name": "EMB",
+    "categories": [
+      "agents",
+      "reasoning"
+    ]
+  },
+  "fmr-bench-ai-swe": {
+    "name": "FMR-Bench AI SWE",
+    "categories": [
+      "agents",
+      "code"
+    ]
+  },
+  "fmr-bench-code-quality": {
+    "name": "FMR-Bench Code Quality",
+    "categories": [
+      "agents",
+      "code"
+    ]
+  },
+  "fmr-bench-ultra-long-horizon": {
+    "name": "FMR-Bench Ultra Long Horizon",
+    "categories": [
+      "agents",
+      "code",
+      "reasoning"
+    ]
+  },
+  "frontiercode-aa-2.0": {
+    "name": "FrontierCode-AA 2.0",
+    "categories": [
+      "agents",
+      "code"
+    ]
+  },
+  "frontier-finance": {
+    "name": "Frontier Finance",
+    "categories": [
+      "agents",
+      "reasoning"
+    ]
+  },
+  "frontierml": {
+    "name": "FrontierML",
+    "categories": [
+      "agents",
+      "code",
+      "reasoning"
+    ]
+  },
+  "frontierrsi-v1.1": {
+    "name": "FrontierRSI v1.1",
+    "categories": [
+      "agents",
+      "reasoning"
+    ]
+  },
+  "gdpval-aa-1.0": {
+    "name": "GDPval-AA 1.0",
+    "categories": [
+      "agents",
+      "general",
+      "reasoning"
+    ]
+  },
+  "gdpx-v1.0": {
+    "name": "GDPx v1.0",
+    "categories": [
+      "agents",
+      "reasoning"
+    ]
+  },
+  "medagentbench": {
+    "name": "MedAgentBench",
+    "categories": [
+      "agents",
+      "healthcare"
+    ]
+  },
+  "medcalc-bench-verified": {
+    "name": "MedCalc-Bench Verified",
+    "categories": [
+      "agents",
+      "healthcare"
+    ]
+  },
+  "nl2repo-pro": {
+    "name": "NL2Repo-Pro Bench",
+    "categories": [
+      "agents",
+      "code"
+    ]
+  },
+  "osworld-2.1": {
+    "name": "OSWorld v2.1",
+    "categories": [
+      "agents"
+    ]
+  },
+  "posttrainbench-v1.2": {
+    "name": "PostTrainBench v1.2",
+    "categories": [
+      "agents",
+      "code"
+    ]
+  },
+  "rsi-infra-bench": {
+    "name": "RSI-Infra Bench",
+    "categories": [
+      "agents",
+      "reasoning"
+    ]
+  },
+  "swe-marathon-v1.2": {
+    "name": "SWE-Marathon v1.2",
+    "categories": [
+      "agents",
+      "code"
+    ]
+  },
+  "swe-sweep": {
+    "name": "SWE-SWEEP",
+    "categories": [
+      "agents",
+      "code"
+    ]
+  },
+  "tax-agent-bench": {
+    "name": "Tax Agent Bench",
+    "categories": [
+      "agents",
+      "reasoning"
+    ]
+  },
+  "terminal-bench-4.1": {
+    "name": "Terminal-Bench 4.1",
+    "categories": [
+      "agents",
+      "code"
+    ]
+  },
+  "terminal-bench-science": {
+    "name": "Terminal Bench Science",
+    "categories": [
+      "agents",
+      "code",
+      "science"
+    ]
+  },
+  "vals-finance-index": {
+    "name": "Vals Finance Index",
+    "categories": [
+      "agents",
+      "reasoning"
+    ]
+  },
+  "vals-index-v2.2": {
+    "name": "Vals Index v2.2",
+    "categories": [
+      "agents",
+      "reasoning"
+    ]
+  },
+  "work360": {
+    "name": "Work360",
+    "categories": [
+      "agents",
+      "productivity",
+      "reasoning"
+    ]
   }
 }

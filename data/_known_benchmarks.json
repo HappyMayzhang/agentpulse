@@ -2101,5 +2101,37 @@
       "productivity",
       "reasoning"
     ]
+  },
+  "k-officebench": {
+    "name": "K-OfficeBench",
+    "categories": [
+      "agents",
+      "productivity"
+    ]
+  },
+  "ko-gdpval": {
+    "name": "Ko-GDPval",
+    "categories": [
+      "agents",
+      "knowledge",
+      "productivity"
+    ]
+  },
+  "mcp-atlas-filtered": {
+    "name": "MCP Atlas (filtered)",
+    "categories": [
+      "agents",
+      "code",
+      "reasoning",
+      "tool_calling"
+    ]
+  },
+  "swe-bench-pro-v2-hard": {
+    "name": "SWE-Bench Pro v2 Hard",
+    "categories": [
+      "agents",
+      "code",
+      "reasoning"
+    ]
   }
 }

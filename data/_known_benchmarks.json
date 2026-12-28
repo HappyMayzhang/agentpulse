@@ -2133,5 +2133,56 @@
       "code",
       "reasoning"
     ]
+  },
+  "agent-arena-index": {
+    "name": "Agent Arena Index",
+    "categories": [
+      "agents",
+      "reasoning"
+    ]
+  },
+  "code-migration-v1.1": {
+    "name": "Code Migration v1.1",
+    "categories": [
+      "agents",
+      "code"
+    ]
+  },
+  "cyberoffense": {
+    "name": "CyberOffense",
+    "categories": [
+      "agents",
+      "safety"
+    ]
+  },
+  "deepsecbench-aa": {
+    "name": "DeepsecBench-AA",
+    "categories": [
+      "agents",
+      "safety"
+    ]
+  },
+  "legal-research-bench-v2": {
+    "name": "Legal Research Bench v2",
+    "categories": [
+      "agents",
+      "reasoning"
+    ]
+  },
+  "livebench-2.0": {
+    "name": "LiveBench 2.0",
+    "categories": [
+      "agents",
+      "code",
+      "general",
+      "reasoning"
+    ]
+  },
+  "vals-legal-index": {
+    "name": "Vals Legal Index",
+    "categories": [
+      "agents",
+      "reasoning"
+    ]
   }
 }
